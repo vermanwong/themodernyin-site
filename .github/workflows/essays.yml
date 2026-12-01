@@ -1,0 +1,21 @@
+name: Sync Substack essays
+on:
+  schedule:
+    - cron: "17 11 * * *"   # daily, 7:17pm Hong Kong (after Monday 6pm posts)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/fetch_essays.py
+      - name: Commit if changed
+        run: |
+          git config user.name "essay-sync"
+          git config user.email "actions@github.com"
+          git add assets/essays.json
+          git diff --cached --quiet || (git commit -m "Update essays from Substack" && git push)
