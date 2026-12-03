@@ -34,7 +34,7 @@ nav .btn{margin:0;padding:10px 18px}
 .dark .btn.ghost{color:var(--ivory);border-color:var(--ivory)}
 
 /* sections */
-.hero{padding:80px 0 100px}
+.hero{padding-top:80px;padding-bottom:100px}
 section{padding:88px 0;border-top:1.3px solid var(--line)}
 .dark{background:var(--ink);color:var(--ivory);border-top:0}
 .dark .k{color:var(--gold)}
@@ -83,6 +83,11 @@ section{padding:88px 0;border-top:1.3px solid var(--line)}
 .faq details[open] summary::after{content:"–"}
 .faq details p{margin-top:12px}
 
+/* at-a-glance offer list in hero */
+.glance{list-style:none;padding:0;margin:26px 0 30px;display:flex;flex-wrap:wrap;gap:10px}
+.glance li{border:1px solid var(--line);background:rgba(255,255,255,.55);padding:8px 14px;font-size:15px;font-weight:400}
+.glance li::before{content:"";display:inline-block;width:7px;height:7px;background:var(--cin);margin-right:9px;vertical-align:middle}
+
 iframe{width:100%;max-width:560px;height:320px;border:1px solid #0002;background:#fff}
 footer{padding:40px 0;font-size:14px;border-top:1.3px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
@@ -91,7 +96,12 @@ footer p{margin:0;opacity:.75}
 @media(max-width:820px){
   nav ul li:not(.cta){display:none}
   .about,.offer{grid-template-columns:1fr;gap:24px}
-  .hero{padding:48px 0 64px}
+  .hero{padding-top:40px;padding-bottom:56px}
+  .wrap{padding:0 22px}
+  .hero .k{letter-spacing:.2em}
+  h1{font-size:44px}
+  .lead{font-size:18px}
+  .btn{margin-right:10px;padding:13px 20px}
   section{padding:64px 0}
 }
 @media(max-width:520px){
