@@ -65,7 +65,7 @@ section{padding:88px 0;border-top:1.3px solid var(--line)}
 
 /* about */
 .about{display:grid;grid-template-columns:1fr 1.5fr;gap:56px;align-items:start}
-.about img{width:100%;max-width:260px}
+.about img{width:100%;max-width:300px;aspect-ratio:4/5;object-fit:cover}
 
 /* workshops page */
 .offer{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;padding:56px 0;border-top:1px solid rgba(30,27,24,.15)}
@@ -97,7 +97,7 @@ footer p{margin:0;opacity:.75}
   nav ul li:not(.cta){display:none}
   .about,.offer{grid-template-columns:1fr;gap:24px}
   .hero{padding-top:40px;padding-bottom:56px}
-  .wrap{padding:0 22px}
+  .wrap{padding-left:22px;padding-right:22px}
   .hero .k{letter-spacing:.2em}
   h1{font-size:44px}
   .lead{font-size:18px}
@@ -110,7 +110,7 @@ footer p{margin:0;opacity:.75}
   .pairs .head{display:none}
   .pairs .row div::before{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--cin);content:"West"}
   .pairs .row div+div::before{content:"East"}
-  .about img{max-width:120px}
+  .about img{max-width:220px}
 }
 
 /* essays list */
