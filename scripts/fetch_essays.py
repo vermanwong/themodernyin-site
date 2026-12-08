@@ -67,7 +67,7 @@ items = None
 data = get(FEED)
 if data:
     try:
-        items = from_rss(data)
+        items = from_rss(data) or None
         print("Read feed directly")
     except Exception as e:
         print(f"Direct feed unreadable: {e}")
@@ -76,7 +76,7 @@ if items is None:
     data = get(RELAY)
     if data:
         try:
-            items = from_relay(data)
+            items = from_relay(data) or None
             print("Read feed via rss2json")
         except Exception as e:
             print(f"Relay unreadable: {e}")
