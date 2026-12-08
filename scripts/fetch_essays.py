@@ -9,7 +9,7 @@ from datetime import datetime
 from email.utils import parsedate_to_datetime
 
 FEED = "https://themodernyin.substack.com/feed"
-RELAY = "https://api.rss2json.com/v1/api.json?rss_url=" + urllib.parse.quote(FEED, safe="")
+RELAY = "https://api.rss2json.com/v1/api.json?rss_url=" + urllib.parse.quote(FEED + "?t=" + str(int(time.time() // 3600)), safe="")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
